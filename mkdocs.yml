@@ -55,3 +55,6 @@ nav:
   - Home: index.md
   - Blog:
       - OpenVPN Behind CGNAT: blog/posts/openvpn_behind_cgnat.md
+      - "ZTE F50 Part 1: 1.8V Test Point & BROM Unbrick (Debian 13)": blog/posts/zte_f50_part1_unbrick_brom_linux.md
+      - "ZTE F50 Part 2: B16 vs B09 Downgrade & Magisk Root": blog/posts/zte_f50_part2_b16_vs_b09_root.md
+      - "ZTE F50 Part 3: OpenWrt + MU300 Panel (32 GB)": blog/posts/zte_f50_part3_openwrt_mu300_32gb.md
